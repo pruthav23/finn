@@ -1,11 +1,9 @@
 prices: 20 stocks
-filings: 2026-11-01 → 2026-12-01
-filings: 229 raw
+filings: 2026-11-03 → 2026-12-03
+filings: 215 raw
 opaque: 49 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
-Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -33,32 +31,33 @@ Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
 Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-triage: 72 headlines
-enrich: 7 results
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
+triage: 63 headlines
+enrich: 6 results
 results cross-check against screener:
   BHARTIARTL Q2 FY27 consolidated VERIFIED  [cache] revenue ✓✓✓  PBT ✓✓✓  net profit ✓✓✓  EBITDA ✓✓✓  | EBITDA 34805.1 vs screener OP 34946
            notes: PBT includes exceptional items: a charge of ₹353 cr last quarter. EBITDA excludes them. / An exceptional charge of ₹1,802 million has been recognised in respect of expenses incurred in connection with the listing.
   HAL        no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf
-  ITC        Q2 FY27 consolidated VERIFIED  [cache] revenue ✓✓✓  PBT ✓✓✓  net profit ✓✓✓  EBITDA ✓✓✓  | EBITDA 5644.83 vs screener OP 5645
-           notes: Revenue is shown net of excise duty, as screener reports it; the statement's gross revenue is ₹30,578 cr this quarter. / PBT includes exceptional items: a gain of ₹406 cr last quarter. EBITDA excludes them. / Exceptional items represent expenses for acquisition of pulp and paper business of Aditya Birla Real Estate Limited, gain on remeasurement of existing interest in Sproutlife at fair value, and final settlement of insurance claim towards leaf tobacco stocks.
   M&M        Q2 FY27 consolidated VERIFIED  [cache] revenue ✓✓✓  PBT ✓✓✓  net profit ✓✓✓  EBITDA ✓✓✓  | EBITDA 10221.46 vs screener OP 10221
   MARUTI     no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b74a7fe-194c-4a61-8cf6-dbba26573f57.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
@@ -75,28 +74,26 @@ Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
-bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
+bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 assess: 11 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-enrich: 2 one-liners
+enrich: 3 one-liners
 Warning: TT: undefined function: 21
 
 ACT
-  [90] ITC        Results       2026-11-02 +2  Unaudited Financial Results of the Company for the Quarter and Six Months ended 30th September, 2026
-         why: EBITDA margin dropped 6.5 pp YoY to 27.9%, pulling down PAT by 18.7% YoY to ₹4,168 cr as earnings power contracted.
   [87] HAL        Results       2026-11-12  Audited Financial Result (Standalone and Consolidated ) for the quarter and half year ended 30th September, 20
          why: —
   [87] TITAN      Results       2026-11-05 +3  Outcome of the Board Meeting
@@ -105,33 +102,39 @@ ACT
          why: Revenue rose 16.7% YoY to ₹60,878 cr and PAT jumped 30.9% to ₹8,888 cr, expanding earnings power through steady margin execution.
   [87] M&M        Results       2026-11-05 +4  Mahindra & Mahindra reported consolidated quarterly revenue of Rs. 57,514.98 crores and net profit of Rs. 5,16
          why: Revenue rose 25.3% YoY to ₹57,515 cr while PAT grew 24.9% YoY to ₹4,588 cr, keeping earnings power steady despite a 1.7 pp drop in EBITDA margin.
-  [80] COALINDIA  M&A           2026-11-27 +3  Mahanadi Coalfields completed its IPO at ₹136 per share, raising proceeds through the sale of 66.18 crore shar
-         why: Unlocks substantial cash proceeds from the subsidiary share sale while retaining majority control and consolidated reporting.
+  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136.00 per share, reducing the company's stake from 100% to 90.00% u
+         why: Unlocks subsidiary value and generates cash through the share sale while retaining majority control.
   [80] MARUTI     Results       2026-11-10  Reference to the Financial Results issued by Suzuki Motor Corporation
          why: —
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: Leadership continuity depends on the new chief financial officer managing financial reporting and capital strategy effectively.
-  [78] BAJFINANCE Fund raise    2026-11-17 +1  Bajaj Finance allotted 11,41,46,341 equity shares at ₹1,025 each, aggregating ₹11,700 crore via qualified inst
-         why: Existing shareholders face equity dilution as paid-up share capital increases from ₹622.595 million to ₹634.010 million.
+         why: Leadership transition at the financial chief position introduces execution risk regarding financial reporting and capital allocation strategy.
+  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotted 11,41,46,341 equity shares at ₹1,025 each through QIP, raising ₹11,700 crore on November 17, 2026.
+         why: Existing shareholding gets diluted by 1.83 percent as paid-up capital increases following the equity raise.
   [78] HAL        Management    2026-11-13  Shri Shrirang Anilrao Kothe is appointed as CEO of the Helicopter Complex effective November 13, 2026.
-         why: Leadership changes in key business complexes shape strategic execution and operational performance.
-  [74] M&M        Fund raise    2026-11-06  Mahindra & Mahindra approved investing up to Rs 1,450 crore in the rights issue of its subsidiary SML Mahindra
-         why: Capital allocation increases funding commitment to the subsidiary, impacting cash reserves for the core business.
+         why: Leadership changes in a key business complex may influence operational execution and strategic growth.
+  [74] BAJFINANCE Fund raise    2026-11-11 +1  Bajaj Finance opened its qualified institutions placement on November 11, 2026, setting a floor price of ₹992.
+         why: Equity dilution risk increases as new shares are issued to institutional investors.
 
 GLANCE
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
-         why: —
+         why: New leadership in key operational and human resource roles may influence mining efficiency and workforce management strategies.
   [48] HAL        M&A           2026-11-03  HAL acquired CAE Canada's 50% stake in HATSOFF Helicopter Training Pvt. Ltd., making it a wholly-owned subsidi
-         why: Increases consolidated ownership in the training joint venture to full control, absorbing remaining earnings.
-  [42] SUNPHARMA  Press release 2026-11-02 +1  Sun Pharma clarified that a news report about halting eye-care drug production at its Assam facility refers to
-         why: Unverified quality halts at manufacturing facilities create regulatory risks that could impact operational output and earnings.
-  [39] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to 15,000 crore from GRSE for two Next Generation Corvettes for the Ind
-         why: This contract adds a multi-billion-rupee defence order to the backlog, supporting future revenue growth in the precision engineering segment.
-  [38] BAJFINANCE Fund raise    2026-11-11 +1  On November 11, 2026, Bajaj Finance opened its qualified institutions placement with a floor price of ₹992.25 
-         why: Special committee meeting held for qualified institutional placement.
-  [35] LT         Press release 2026-11-23  Subsidiary LTN Compute secured a large order between ₹2,500 crore and ₹5,000 crore to deploy additional NVIDIA
-         why: Expands digital infrastructure revenues into high-growth artificial intelligence computing markets.
-  [35] DIXON      Press release 2026-11-21  On 21st November 2026 Dixon Technologies consummated the acquisition of movable assets from Vimal Plast for ₹4
-         why: Asset purchase agreement executed with Vimal Plast.
+         why: Increases ownership in the training venture to full control, altering consolidated earnings and future growth contributions.
+  [39] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, to construct two Next Generation Corvettes for the Ind
+         why: This contract adds a multi-thousand crore rupee order to the backlog, supporting revenue growth in the defense segment.
+  [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
+         why: Wins battery energy storage system order.
+  [39] LT         Press release 2026-11-23  L&T subsidiary LTN Compute secured a large order to deploy additional NVIDIA B300 GPUs at its Chennai campus.
+         why: This order adds revenue from digital infrastructure and advances the company's expansion into artificial intelligence services.
+  [36] INFY       M&A           2026-11-18  Infosys subsidiary Infosys Singapore is investing JPY 1.59bn to acquire a 10.1% stake in NTT Docomo Playspace,
+         why: The minority investment creates a partnership in the Japanese market without materially altering near-term earnings or cash flows.
+  [36] BHARTIARTL Litigation    2026-11-06 +1  Bharti Airtel received a penalty notice of Rs. 1,60,000 from the Department of Telecommunications for alleged 
+         why: —
+  [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
+         why: Increases vehicle prices.
+  [35] COALINDIA  Press release 2026-11-19  On November 19, 2026, the Ministry of Heavy Industries issued a Letter of Intent to Coal India for setting up 
+         why: —
+  [35] LT         Press release 2026-11-09  L&T bags (Significant*) order from Noida Metro for Aqua Line Extension
+         why: Secures metro line extension order.
 
-digest: 205 items {"act":11,"glance":7,"routine":187} · 20 quotes · 23 LLM calls (64 cached) · 34198 tokens · 120s
+digest: 195 items {"act":10,"glance":10,"routine":175} · 20 quotes · 17 LLM calls (70 cached) · 28896 tokens · 89s
