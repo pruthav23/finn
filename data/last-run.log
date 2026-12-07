@@ -1,7 +1,7 @@
 prices: 20 stocks
-filings: 2026-11-04 → 2026-12-04
-filings: 217 raw
-opaque: 48 filings with uninformative titles
+filings: 2026-11-07 → 2026-12-07
+filings: 177 raw
+opaque: 36 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -10,6 +10,7 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -17,52 +18,29 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
 Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-triage: 65 headlines
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
-enrich: 6 results
+Warning: TT: undefined function: 21
+triage: 60 headlines
+enrich: 4 results
+[gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
+[gemini] gemini-3.8-flash overloaded → gemini-3.7-flash
+[gemini] gemini-3.7-flash overloaded → gemini-3.6-flash
 results cross-check against screener:
-  BHARTIARTL Q2 FY27 consolidated VERIFIED  [cache] revenue ✓✓✓  PBT ✓✓✓  net profit ✓✓✓  EBITDA ✓✓✓  | EBITDA 34805.1 vs screener OP 34946
-           notes: PBT includes exceptional items: a charge of ₹353 cr last quarter. EBITDA excludes them. / An exceptional charge of ₹1,802 million has been recognised in respect of expenses incurred in connection with the listing.
+  BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
   HAL        no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf
-  M&M        Q2 FY27 consolidated VERIFIED  [cache] revenue ✓✓✓  PBT ✓✓✓  net profit ✓✓✓  EBITDA ✓✓✓  | EBITDA 10221.46 vs screener OP 10221
   MARUTI     no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b74a7fe-194c-4a61-8cf6-dbba26573f57.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
-  TITAN      no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=86009cba-ca03-4d35-bad8-b1988cfcff13.pdf
-enrich: 11 management changes
+enrich: 10 management changes
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -72,10 +50,9 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
-[gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
-bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
@@ -84,103 +61,45 @@ bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exha
 bio lookup failed (smart) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-assess: 13 filings read before ranking
+assess: 12 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-enrich: 16 one-liners
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
+enrich: 1 one-liners
 
 ACT
   [90] HAL        Results       2026-11-12  Audited Financial Result (Standalone and Consolidated ) for the quarter and half year ended 30th September, 20
          why: —
-  [90] MARUTI     Results       2026-11-10  Reference to the Financial Results issued by Suzuki Motor Corporation
+  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136 per share on November 27, 2026, reducing the company's stake fro
+         why: Monetizes a portion of the subsidiary holding and introduces outside equity ownership while retaining control.
+  [80] MARUTI     Results       2026-11-10  Reference to the Financial Results issued by Suzuki Motor Corporation
          why: —
-  [90] TITAN      Results       2026-11-05 +3  Outcome of the Board Meeting
-         why: —
-  [90] BHARTIARTL Results       2026-11-05 +5  Financial Results for the second quarter and six months ended September 30, 2026
-         why: Revenue rose 16.7% YoY to ₹60,878 cr and PAT jumped 30.9% to ₹8,888 cr, expanding earnings power through steady margin execution.
-  [90] M&M        Results       2026-11-05 +4  Mahindra & Mahindra reported consolidated quarterly revenue of Rs. 57,514.98 crores and net profit of Rs. 5,16
-         why: Revenue rose 25.3% YoY to ₹57,515 cr while PAT grew 24.9% YoY to ₹4,588 cr, keeping earnings power steady despite a 1.7 pp drop in EBITDA margin.
-  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136.00 per share, reducing Coal India's stake from 100% to 90.00% up
-         why: Unlocks direct subsidiary market value and generates ₹8,901.0 crore in cash proceeds from the share sale.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: Leadership transition at the chief financial officer level alters financial oversight and internal controls.
-  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotment Committee approved the issue of 114,146,341 equity shares at ₹1,025 each, aggregating ₹11,700 crore 
-         why: Existing shareholders face equity dilution as paid-up share capital increases by 1.83%.
+         why: Leadership transition in the key financial role introduces operational adjustments during the handover period.
+  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotted 11,41,46,341 equity shares via qualified institutions placement at ₹1,025 per share, raising ₹11,700 
+         why: Existing shareholders face equity dilution as paid-up share capital increases by 1.8 percent.
   [78] HAL        Management    2026-11-13  Shri Shrirang Anilrao Kothe is appointed as CEO of the Helicopter Complex effective November 13, 2026.
-         why: Leadership change in a key operational complex alters execution risk and strategic direction.
-  [74] BAJFINANCE Fund raise    2026-11-11 +1  The qualified institutions placement committee approved opening the QIP on November 11, 2026, with a floor pri
-         why: This equity raise increases share count and dilutes existing shareholders.
+         why: New leadership for the helicopter division may alter strategic execution and operational performance in this segment.
+  [76] COALINDIA  M&A           2026-12-05 +1  The board approved a sponsor support undertaking for joint venture Bharat Coal Gasification and Chemicals Limi
+         why: Potential cash outflows for equity support, cost overruns, and debt servicing obligations increase capital allocation risks.
+  [74] BAJFINANCE Fund raise    2026-11-11 +1  Bajaj Finance opened its qualified institutions placement on November 11, 2026, setting a floor price of ₹992.
+         why: Existing shareholders face potential equity dilution as the capital raise proceeds.
 
 GLANCE
-  [66] M&M        Fund raise    2026-11-06  Mahindra & Mahindra approved investing up to ₹1,450 crore in SML Mahindra's rights issue on November 6, 2026.
-         why: Cash outflow reduces liquidity while increasing capital allocation to the subsidiary.
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
          why: —
-  [44] ETERNAL    M&A           2026-12-04  Eternal completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on Decembe
-         why: This cross-investment rearranges portfolio assets without altering core earnings or scale.
-  [39] LT         Press release 2026-12-02  L&T Wins (Major*) Order for Bengaluru Airport Expansion
-         why: —
-  [39] LT         Press release 2026-12-01  On December 1, 2026, Larsen & Toubro secured mega orders from Garden Reach Shipbuilders & Engineers for constr
-         why: —
-  [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: —
-  [39] LT         Press release 2026-11-23  Larsen & Toubro Secures (Large*) Order for Deploying AI Cluster
-         why: —
-  [35] TCS        Press release 2026-12-04  Press Release - TCS-SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as 
-         why: —
-  [35] ETERNAL    Press release 2026-12-02  Company launched Ether, an enterprise AI platform that allows non-engineers to build internal workflows and ap
-         why: —
-  [35] M&M        Press release 2026-12-01  Company received an overall independent ESG rating of 78.1 from SES ESG Research, up from 77.9 previously.
-         why: —
-  [35] COALINDIA  Press release 2026-12-01  Coal India announced a 12 percent growth in coal supplies to the power sector at 55.8 million tonnes in Novemb
-         why: —
-  [35] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
-         why: —
-  [35] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
-         why: —
-  [35] INFY       Press release 2026-11-25  Infosys became the world's first organization to achieve CMMI AI Maturity Level 5, validating its responsible 
-         why: —
-  [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
-         why: —
-  [35] DIXON      Press release 2026-11-21  On 21st November 2026 Dixon Technologies consummated the acquisition of movable assets from Vimal Plast for ₹4
-         why: —
-  [35] RELIANCE   Press release 2026-11-19  This is further to the disclosure dated November 13, 2026 made by the Company. We wish to inform you that the 
-         why: —
-  [35] COALINDIA  Press release 2026-11-19  On November 19, 2026, the Ministry of Heavy Industries issued a Letter of Intent to Coal India for setting up 
-         why: —
-  [35] RELIANCE   Press release 2026-11-17  This is further to the disclosure dated November 12, 2026 made by the Company. We wish to inform you that the 
-         why: —
-  [35] INFY       Press release 2026-11-17  Infosys has been named a Leader in the Gartner Magic Quadrant for Public Cloud Optimization and Transformation
-         why: —
-  [35] TCS        Press release 2026-11-17  Press Release - HFS Research ranks TCS as a leader in agentic application management services
-         why: —
-  [35] RELIANCE   Press release 2026-11-16  This is further to the disclosure dated November 6, 2026 made by the Company. We wish to inform you that the C
-         why: —
-  [35] INFY       Press release 2026-11-12  Infosys Science Foundation announces winners of Infosys Prize 2026
-         why: —
-  [35] LT         Press release 2026-11-09  L&T bags (Significant*) order from Noida Metro for Aqua Line Extension
-         why: —
-  [35] TCS        Press release 2026-11-04  Press Release - TCS Enterprise AI Study: 84% say productivity is AI''s top benefit; just 10% let AI act withou
-         why: —
+  [48] ETERNAL    M&A           2026-12-04  Eternal Limited completed the acquisition of shares in Vivish Technologies Private Limited and sale of shares 
+         why: This corporate restructuring shifts equity holdings across associates, altering investment exposures without impacting near-term earnings.
+  [44] DIXON      M&A           2026-11-21  Dixon Technologies consummated the acquisition of movable assets from Vimal Plast (India) Private Limited for 
+         why: Expands manufacturing capabilities through the integration of acquired equipment and tools.
+  [39] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to 15,000 crore from GRSE to construct two Next Generation Corvettes fo
+         why: Securing these major defense shipbuilding contracts supports long-term revenue growth in the high-tech manufacturing segment.
+  [39] LT         Press release 2026-11-23  Larsen & Toubro secured a large order worth ₹2,500 to ₹5,000 crore to deploy NVIDIA B300 GPUs at its Chennai c
+         why: Expands revenue in the digital infrastructure segment by adding large-scale artificial intelligence computing capacity.
+  [36] ICICIBANK  Litigation    2026-11-27  ICICI Bank received an appellate order for a GST demand of INR 36.80 crore, including tax, interest, and penal
+         why: Creates a tax demand liability from state tax authorities.
+  [36] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
+         why: Adds energy storage project contracts to the order book.
 
-digest: 196 items {"act":10,"glance":25,"routine":161} · 20 quotes · 21 LLM calls (78 cached) · 29026 tokens · 335s
-errors (1):
-  triage: Error: Gemini: retries exhausted (last status 503)
+digest: 168 items {"act":8,"glance":7,"routine":153} · 20 quotes · 21 LLM calls (45 cached) · 52087 tokens · 353s
