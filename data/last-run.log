@@ -1,7 +1,7 @@
 prices: 20 stocks
-filings: 2026-11-08 → 2026-12-08
-filings: 187 raw
-opaque: 37 filings with uninformative titles
+filings: 2026-11-09 → 2026-12-09
+filings: 196 raw
+opaque: 39 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -23,22 +23,23 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
 Warning: TT: invalid function id: 136
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
-triage: 64 headlines
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+triage: 70 headlines
 enrich: 4 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
   HAL        no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf
   MARUTI     no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b74a7fe-194c-4a61-8cf6-dbba26573f57.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
-enrich: 11 management changes
+enrich: 12 management changes
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -47,70 +48,70 @@ Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-assess: 16 filings read before ranking
+assess: 13 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-enrich: 2 one-liners
-Warning: TT: undefined function: 21
+enrich: 4 one-liners
 Warning: TT: undefined function: 21
 
 ACT
   [90] HAL        Results       2026-11-12  Audited Financial Result (Standalone and Consolidated ) for the quarter and half year ended 30th September, 20
          why: —
-  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136 per share, listing on November 27, 2026, reducing Coal India's s
-         why: Unlocks subsidiary value and brings cash inflows while retaining majority control and consolidated financial reporting.
+  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136 per share, listing on BSE and NSE on November 27, 2026, reducing
+         why: Unlocks subsidiary value and brings cash inflows while retaining majority control and consolidated earnings.
   [80] MARUTI     Results       2026-11-10  Reference to the Financial Results issued by Suzuki Motor Corporation
          why: —
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: Leadership transition at the financial chief position introduces execution risks regarding financial reporting and strategic capital allocation.
-  [78] BAJFINANCE Fund raise    2026-11-17 +1  Bajaj Finance allotted 11,41,46,341 equity shares via QIP at ₹1,025 per share, raising ₹11,700 crore.
-         why: Equity dilution expands capital base while strengthening financial resources for future lending growth.
+         why: Leadership transition at the financial chief level introduces execution risks to financial reporting and capital allocation strategies.
+  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotted 11,41,46,341 equity shares at ₹1,025 each via QIP, raising ₹11,700 crore on November 17, 2026.
+         why: Expands the equity capital base, increasing share count and reducing per-share earnings through dilution.
   [78] HAL        Management    2026-11-13  Shri Shrirang Anilrao Kothe is appointed as CEO of the Helicopter Complex effective November 13, 2026.
-         why: Leadership change in a key operating division shifts operational oversight and execution risk for the helicopter business.
-  [76] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for its joint venture BCGCL, backing its debt financin
-         why: Commitment to fund equity and potential cost overruns increases financial risk and capital allocation obligations.
-  [74] BAJFINANCE Fund raise    2026-11-11 +1  Bajaj Finance opened its qualified institutional placement on November 11, 2026, fixing a floor price of ₹992.
-         why: Existing shareholders will face equity dilution upon the allotment of new shares to institutional buyers.
+         why: Leadership changes at key business segments affect operational execution and strategic direction.
+  [76] COALINDIA  M&A           2026-12-05 +1  The board approved a sponsor support undertaking for joint venture Bharat Coal Gasification and Chemicals Limi
+         why: Financial commitments increase contingent liabilities and potential funding obligations for future project cost overruns.
+  [74] BAJFINANCE Fund raise    2026-11-11 +1  Bajaj Finance opened its qualified institutions placement on November 11, 2026, setting a floor price of ₹992.
+         why: Existing shareholdings will face dilution as new equity shares are issued to qualified institutional buyers.
 
 GLANCE
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
          why: —
-  [52] ETERNAL    M&A           2026-12-04  Eternal Limited completed the acquisition of shares in Vivish Technologies Private Limited and the sale of sha
-         why: —
-  [44] LT         M&A           2026-12-08  Torrent Power invested ₹129.72 crore for a 49% stake in Panipat Green Hydrogen, making it a joint venture with
-         why: This partnership shares capital outlay and operational risks for the green hydrogen project through a co-control framework.
-  [44] INFY       M&A           2026-11-18  Infosys Singapore Pte. Ltd. is investing JPY 1.59bn for a 10.1% stake in NTT Docomo Playspace, Inc. on Novembe
-         why: Expands geographic reach in Japan through an artificial intelligence and metaverse joint venture partnership.
-  [39] LT         Press release 2026-12-01  L&T secured a mega order from GRSE for constructing two Next Generation Corvettes for the Indian Navy on Decem
-         why: —
-  [39] LT         Press release 2026-11-23  Subsidiary LTN Compute secured a large order ranging from ₹2,500 crore to ₹5,000 crore to deploy additional NV
-         why: Expands revenue streams into advanced AI infrastructure and enterprise computing services.
-  [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
-         why: Monthly sales figures signal demand trends for vehicles.
-  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
-         why: Monthly sales data indicates vehicle volume performance.
-  [38] COALINDIA  Press release 2026-11-19  On November 19, 2026, the Ministry of Heavy Industries issued a Letter of Intent to Coal India for setting up 
-         why: Securing new material contracts expands business lines.
+  [48] ETERNAL    M&A           2026-12-04  Eternal completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on Decembe
+         why: The portfolio restructuring alters non-core investments without affecting consolidated earnings or growth.
+  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier aircraft.
+         why: Secures revenue addition for future order execution and reinforces defense manufacturing growth.
+  [39] LT         Press release 2026-12-01  L&T secured a mega order ranging from ₹10,000 crore to ₹15,000 crore from GRSE to construct two Next Generatio
+         why: The defence contract adds revenue visibility for the precision engineering vertical.
+  [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
+         why: New energy order win contributes to clean energy segment growth.
+  [38] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
+         why: Price increases protect profit margins against input cost inflation.
+  [37] MARUTI     Insider trade 2026-11-19  The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & T
+         why: Institutional shareholding change reflects portfolio adjustments by large investors.
   [36] ICICIBANK  Litigation    2026-11-27  ICICI Bank received an appellate order for a GST demand of INR 36.80 crore, including tax, interest, and penal
-         why: Tax demand orders create potential contingent liabilities.
-  [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
-         why: Price hikes on select models impact profit margins and demand.
+         why: Tax demand creates contingent liability pending appellate review.
+  [35] LT         Press release 2026-12-08  L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business
+         why: Order wins build up the infrastructure segment's execution pipeline.
+  [35] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: Monthly sales volumes indicate consumer demand trends and revenue run-rate.
+  [35] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: Monthly sales volumes provide visibility into near-term automotive demand.
+  [35] LT         Press release 2026-11-23  L&T subsidiary LTN Compute secured a large order to deploy additional NVIDIA B300 GPUs at its Chennai campus.
+         why: This order adds routine contract wins in digital infrastructure, contributing incrementally to future revenue growth.
 
-digest: 177 items {"act":8,"glance":11,"routine":158} · 20 quotes · 23 LLM calls (52 cached) · 37636 tokens · 242s
+digest: 187 items {"act":8,"glance":12,"routine":167} · 20 quotes · 22 LLM calls (53 cached) · 34586 tokens · 168s
