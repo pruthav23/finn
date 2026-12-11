@@ -1,8 +1,7 @@
 prices: 20 stocks
-filings: 2026-11-10 → 2026-12-10
-filings: 197 raw
-opaque: 40 filings with uninformative titles
-Warning: TT: undefined function: 21
+filings: 2026-11-11 → 2026-12-11
+filings: 206 raw
+opaque: 42 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -24,20 +23,22 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-triage: 68 headlines
-enrich: 4 results
+triage: 74 headlines
+enrich: 3 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
   HAL        no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf
-  MARUTI     no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2b74a7fe-194c-4a61-8cf6-dbba26573f57.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
 enrich: 11 management changes
 Warning: TT: undefined function: 21
@@ -47,66 +48,76 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
-[gemini] smart tier 429 → using lite
-bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
-bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+[gemini] smart tier 429 → using lite
+bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-assess: 14 filings read before ranking
+assess: 19 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-enrich: 1 one-liners
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+enrich: 2 one-liners
+Warning: TT: undefined function: 21
 
 ACT
   [90] HAL        Results       2026-11-12  Audited Financial Result (Standalone and Consolidated ) for the quarter and half year ended 30th September, 20
          why: —
-  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO of 66,18,36,300 equity shares at ₹136.00 per share, listing on BSE and N
-         why: Coal India realized ₹8,901.0 crore from the subsidiary's public offering while retaining a 90.00% controlling stake.
-  [80] MARUTI     Results       2026-11-10  Reference to the Financial Results issued by Suzuki Motor Corporation
-         why: —
+  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary for USD 14.00 per share on 
+         why: Expands global scale into women's health and biosimilars, altering revenue growth and research outlays.
+  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136 per share, listing on BSE and NSE on November 27, 2026, reducing
+         why: Unlocks subsidiary value and introduces public minority shareholders while retaining majority control.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: Leadership transition at the financial helm introduces execution risk regarding financial reporting, capital allocation, and strategic direction.
-  [78] BAJFINANCE Fund raise    2026-11-17 +1  The company allotted 114,146,341 equity shares at ₹1,025 each, aggregating to ₹11,700 crore through qualified 
-         why: Existing shareholdings are diluted by 1.8 percent to raise ₹11,700 crore for capital expansion.
+         why: The transition in the chief financial officer role introduces execution risk regarding financial reporting and capital allocation strategy.
+  [78] BAJFINANCE Fund raise    2026-11-17 +1  Bajaj Finance allotted 11.41 crore equity shares via QIP at ₹1,025 each, raising ₹11,700 crore on November 17,
+         why: Existing shareholders experience equity dilution as the share capital expands to accommodate the newly issued shares.
   [78] HAL        Management    2026-11-13  Shri Shrirang Anilrao Kothe is appointed as CEO of the Helicopter Complex effective November 13, 2026.
-         why: Brings new leadership to a key manufacturing complex, shaping operational execution and strategic growth.
-  [76] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for its 51 percent joint venture BCGCL for a debt fina
-         why: Financial commitments and guarantees for large joint venture debt raise potential contingent liabilities and future capital allocation risks.
-  [74] BAJFINANCE Fund raise    2026-11-11 +1  The qualified institutions placement committee approved opening the QIP on November 11, 2026, fixing a floor p
-         why: Existing shareholders face equity dilution as new shares are issued to institutional buyers.
+         why: Brings new leadership to a key operational complex, shaping future segment execution and governance.
+  [76] RELIANCE   Litigation    2026-12-11  RIL settled the KG-D6 gas migration dispute by agreeing to pay ₹16,371 crore in two instalments to the Governm
+         why: Removes a long-standing legal overhang and requires cash outflows of ₹16,371 crore over two instalments.
+  [74] BAJFINANCE Fund raise    2026-11-11  The company opened its qualified institutions placement on November 11, 2026, setting a floor price of ₹992.25
+         why: Existing shareholdings will dilute upon the issuance of new equity shares through the institutional placement.
+  [68] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for joint venture BCGCL to secure debt financing of ap
+         why: Financial commitments toward project cost overruns and debt servicing increase potential capital allocation risks.
 
 GLANCE
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
-         why: Senior leadership changes shape operational execution and workforce strategy across core mining and personnel functions.
-  [48] ETERNAL    M&A           2026-12-04  Eternal completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on Decembe
          why: —
-  [44] DIXON      M&A           2026-11-21  Dixon Technologies completed the acquisition of movable assets from Vimal Plast (India) Private Limited for up
-         why: Expands manufacturing infrastructure by integrating new machinery and equipment.
-  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier aircraft.
-         why: Secures revenue support through a major aircraft upgrade order contributing to future defense manufacturing growth.
-  [40] INFY       M&A           2026-11-18  Infosys Singapore to invest JPY 1.59 billion for a 10.1% stake in a joint venture with NTT Docomo in Japan on 
-         why: Expands geographic reach and AI-powered service capabilities in a strategic international market through a minority partnership.
-  [39] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to ₹15,000 crore from GRSE to construct two Next Generation Corvettes f
-         why: This contract secures large defence manufacturing revenue growth over the construction period.
-  [39] LT         Press release 2026-11-23  Larsen & Toubro secured a large order ranging from ₹2,500 crore to ₹5,000 crore to deploy additional NVIDIA B3
-         why: Expands revenue streams in emerging digital infrastructure and high-performance computing markets.
+  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 09, 2026, for upgrading 32 ICG Dornier aircraft.
+         why: This adds to order inflows, supporting future revenue growth.
+  [39] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, for constructing two Next Generation Corvettes for the
+         why: Adds multi-year revenue visibility to the defence portfolio without disclosing specific contract values.
+  [39] LT         Press release 2026-11-23  Subsidiary LTN Compute secured a large order to deploy additional NVIDIA B300 GPUs at its Chennai campus.
+         why: —
+  [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: —
+  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: —
+  [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: New hearing date scheduled for ongoing litigation.
+  [36] RELIANCE   Litigation    2026-12-11  Reliance Industries and Government of India agreed on a settlement amount of ₹16,371 crore for KG D6 gas migra
+         why: —
+  [36] ETERNAL    M&A           2026-12-04  Eternal completed the sale of its shares in Adonmo to Vivish Technologies and acquired shares in Vivish Techno
+         why: —
   [36] ICICIBANK  Litigation    2026-11-27  ICICI Bank received an appellate order for a GST demand of INR 36.80 crore, including tax, interest, and penal
-         why: Tax demand order received from state tax authorities.
-  [36] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: Significant order secured for battery energy storage.
-  [35] LT         Press release 2026-12-02  The public spaces business secured a major EPC order between ₹5,000 crore and ₹10,000 crore from BIAL on Decem
          why: —
+  [35] LT         Press release 2026-12-02  L&T secured a major order between ₹5,000 crore and ₹10,000 crore from BIAL for Bengaluru airport expansion on 
+         why: This contract addition expands the order backlog, supporting future revenue growth.
+  [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
+         why: Increases vehicle prices across select models.
 
-digest: 187 items {"act":8,"glance":10,"routine":169} · 20 quotes · 20 LLM calls (54 cached) · 33034 tokens · 79s
+digest: 196 items {"act":9,"glance":12,"routine":175} · 20 quotes · 27 LLM calls (55 cached) · 44043 tokens · 81s
