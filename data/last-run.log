@@ -1,14 +1,7 @@
 prices: 20 stocks
-filings: 2026-11-11 → 2026-12-11
-filings: 206 raw
-opaque: 42 filings with uninformative titles
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+filings: 2026-11-14 → 2026-12-14
+filings: 191 raw
+opaque: 36 filings with uninformative titles
 Warning: TT: undefined function: 21
 [gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
@@ -27,20 +20,22 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: invalid function id: 136
-Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 32
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-triage: 74 headlines
-enrich: 3 results
+triage: 69 headlines
+enrich: 2 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
-  HAL        no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
-enrich: 11 management changes
+enrich: 9 management changes
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -50,19 +45,12 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 [gemini] smart tier 429 → using lite
-bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (smart) Shri Shrirang Anilrao Kothe Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 assess: 19 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -70,54 +58,55 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-enrich: 2 one-liners
+enrich: 3 one-liners
 Warning: TT: undefined function: 21
 
 ACT
-  [90] HAL        Results       2026-11-12  Audited Financial Result (Standalone and Consolidated ) for the quarter and half year ended 30th September, 20
-         why: —
-  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary for USD 14.00 per share on 
-         why: Expands global scale into women's health and biosimilars, altering revenue growth and research outlays.
-  [80] COALINDIA  M&A           2026-11-27 +2  Mahanadi Coalfields completed its IPO at ₹136 per share, listing on BSE and NSE on November 27, 2026, reducing
-         why: Unlocks subsidiary value and introduces public minority shareholders while retaining majority control.
+  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary on December 11, 2026.
+         why: Expands global scale into women's health and dermatology, changing future earnings growth and capital allocation.
+  [80] RELIANCE   Litigation    2026-12-11  Reliance Industries settled the KG D6 gas migration claim with the Government of India for ₹16,371 crore payab
+         why: The cash outflow reduces liquidity and creates a one-time charge against earnings.
+  [80] COALINDIA  M&A           2026-11-27 +2  Subsidiary Mahanadi Coalfields completed its IPO at ₹136 per share, raising proceeds and reducing the company'
+         why: Unlocks subsidiary value and generates cash proceeds through the public share sale, while retaining majority control.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: The transition in the chief financial officer role introduces execution risk regarding financial reporting and capital allocation strategy.
+         why: Leadership transition in the key financial role may influence financial reporting strategy and investor communication.
   [78] BAJFINANCE Fund raise    2026-11-17 +1  Bajaj Finance allotted 11.41 crore equity shares via QIP at ₹1,025 each, raising ₹11,700 crore on November 17,
-         why: Existing shareholders experience equity dilution as the share capital expands to accommodate the newly issued shares.
-  [78] HAL        Management    2026-11-13  Shri Shrirang Anilrao Kothe is appointed as CEO of the Helicopter Complex effective November 13, 2026.
-         why: Brings new leadership to a key operational complex, shaping future segment execution and governance.
-  [76] RELIANCE   Litigation    2026-12-11  RIL settled the KG-D6 gas migration dispute by agreeing to pay ₹16,371 crore in two instalments to the Governm
-         why: Removes a long-standing legal overhang and requires cash outflows of ₹16,371 crore over two instalments.
-  [74] BAJFINANCE Fund raise    2026-11-11  The company opened its qualified institutions placement on November 11, 2026, setting a floor price of ₹992.25
-         why: Existing shareholdings will dilute upon the issuance of new equity shares through the institutional placement.
-  [68] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for joint venture BCGCL to secure debt financing of ap
-         why: Financial commitments toward project cost overruns and debt servicing increase potential capital allocation risks.
+         why: Existing shareholdings are diluted by the issuance of 11.41 crore new shares, while net worth increases.
+  [76] COALINDIA  M&A           2026-12-05 +1  Coal India approved a sponsor support undertaking for its joint venture Bharat Coal Gasification and Chemicals
+         why: Increases contingent liabilities and financial commitments to support project execution and debt servicing for the joint venture.
+  [72] RELIANCE   Litigation    2026-12-11  Reliance Industries settled the KG-D6 gas migration dispute with the government for ₹16,371 crore payable in t
+         why: Resolving this longstanding litigation requires substantial cash outflows and removes legal uncertainty for the energy business.
 
 GLANCE
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
-         why: —
-  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 09, 2026, for upgrading 32 ICG Dornier aircraft.
-         why: This adds to order inflows, supporting future revenue growth.
-  [39] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, for constructing two Next Generation Corvettes for the
-         why: Adds multi-year revenue visibility to the defence portfolio without disclosing specific contract values.
-  [39] LT         Press release 2026-11-23  Subsidiary LTN Compute secured a large order to deploy additional NVIDIA B300 GPUs at its Chennai campus.
-         why: —
+         why: Senior leadership changes in key operational and human resource roles add internal expertise to guide future execution.
+  [48] ETERNAL    M&A           2026-12-04  Eternal completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on Decembe
+         why: This cross-investment rearranges portfolio assets without materially altering overall earnings or financial risk profile.
+  [44] ITC        M&A           2026-12-14  ITC Infotech acquired 1,67,50,229 equity shares representing an 11% stake in Happiest Minds Technologies on 14
+         why: The subsidiary's acquisition expands the technology portfolio, adding strategic investments that could impact consolidated earnings growth.
+  [42] M&M        Fund raise    2026-12-11  Mahindra & Mahindra invested ₹950.87 crore in the rights issue of subsidiary SML Mahindra, raising its stake f
+         why: Allocates capital to increase the subsidiary stake, consuming cash reserves without immediately altering consolidated operational earnings.
+  [40] HAL        Capex         2026-12-09  Ministry of Defence signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier ai
+         why: This defense order adds to the order book, supporting future revenue growth.
+  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: A scheduled legal hearing date carries no financial impact by itself.
+  [39] LT         Press release 2026-12-01  L&T secured a mega order valued between ₹10,000 crore and ₹15,000 crore from GRSE to construct two Next Genera
+         why: The contract adds substantial new defence manufacturing volume to the order book, supporting future revenue growth.
   [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
-         why: —
+         why: Monthly sales data provides a direct indicator of quarterly revenue.
   [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
-         why: —
-  [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: New hearing date scheduled for ongoing litigation.
-  [36] RELIANCE   Litigation    2026-12-11  Reliance Industries and Government of India agreed on a settlement amount of ₹16,371 crore for KG D6 gas migra
-         why: —
-  [36] ETERNAL    M&A           2026-12-04  Eternal completed the sale of its shares in Adonmo to Vivish Technologies and acquired shares in Vivish Techno
-         why: —
+         why: Monthly sales figures signal demand trends for automotive volumes.
+  [38] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
+         why: Price increases on select models help offset input cost inflation.
   [36] ICICIBANK  Litigation    2026-11-27  ICICI Bank received an appellate order for a GST demand of INR 36.80 crore, including tax, interest, and penal
-         why: —
-  [35] LT         Press release 2026-12-02  L&T secured a major order between ₹5,000 crore and ₹10,000 crore from BIAL for Bengaluru airport expansion on 
-         why: This contract addition expands the order backlog, supporting future revenue growth.
-  [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
-         why: Increases vehicle prices across select models.
+         why: GST demand order represents a minor tax dispute.
+  [35] LT         Press release 2026-12-02  The company won a major EPC order between ₹5,000 crore and ₹10,000 crore from BIAL for Bengaluru airport expan
+         why: This contract win supports future revenue growth and expands the order backlog in the infrastructure segment.
+  [35] COALINDIA  Press release 2026-12-01  Coal India announced a 12 percent growth in coal supplies to the power sector at 55.8 million tonnes in Novemb
+         why: Higher power sector supplies drive volume growth.
+  [35] LT         Press release 2026-11-23  L&T subsidiary LTN Compute secured a large order worth ₹2,500 to 5,000 crore to deploy NVIDIA B300 GPUs in Che
+         why: Expands revenue from emerging technology services and digital infrastructure.
+  [35] DIXON      Press release 2026-11-21  On 21st November 2026 Dixon Technologies consummated the acquisition of movable assets from Vimal Plast for ₹4
+         why: Asset purchase agreement expands manufacturing asset base.
 
-digest: 196 items {"act":9,"glance":12,"routine":175} · 20 quotes · 27 LLM calls (55 cached) · 44043 tokens · 81s
+digest: 180 items {"act":7,"glance":15,"routine":158} · 20 quotes · 25 LLM calls (48 cached) · 42937 tokens · 117s
