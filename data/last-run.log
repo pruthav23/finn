@@ -1,32 +1,32 @@
 prices: 20 stocks
 filings: 2026-11-16 → 2026-12-16
-filings: 201 raw
+filings: 210 raw
 opaque: 36 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+triage: 78 headlines
 [gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-triage: 73 headlines
 enrich: 2 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
@@ -39,18 +39,18 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
-Warning: TT: undefined function: 21
 [gemini] smart tier 429 → using lite
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
+bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Debabrata Ghosh Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (last status 429)
-assess: 16 filings read before ranking
+assess: 18 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
@@ -60,51 +60,141 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-enrich: 5 one-liners
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+enrich: 27 one-liners
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 32
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: invalid function id: 136
 
 ACT
-  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the all-cash acquisition of Organon & Co. at US$ 14.00 per share, making it a wholly owne
-         why: The acquisition expands global scale, product portfolios, and R&D capabilities, altering long-term growth and capital deployment.
-  [80] COALINDIA  M&A           2026-11-27 +1  Mahanadi Coalfields completed its IPO at ₹136 per share, listing on exchanges and reducing Coal India's stake 
-         why: Unlocks direct subsidiary value through listing proceeds while retaining majority control and consolidated reporting.
+  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary on December 11, 2026.
+         why: Expands global reach across 150 countries and adds women's health and dermatology portfolios, altering future growth and integration costs.
+  [80] COALINDIA  M&A           2026-11-27 +1  Mahanadi Coalfields completed its IPO at ₹136.00 per share, reducing Coal India's stake from 100% to 90.00% up
+         why: Unlocks subsidiary value and alters the parent's ownership structure by diluting full control.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: The leadership transition in the chief financial officer role introduces execution and oversight risks to financial reporting and strategic management.
-  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotted 11,41,46,341 equity shares at ₹1,025 each, aggregating ₹11,700 crore via qualified institutional plac
-         why: Increases equity capital and expands the share base, causing earnings dilution for existing shareholders.
-  [72] LT         M&A           2026-12-15  Larsen & Toubro completed the disposal of its entire stake in its subsidiary, L&T Metro Rail (Hyderabad) Limit
-         why: Removes a loss-making infrastructure asset from the portfolio, reducing long-term capital exposure and financial risk.
-  [68] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for its 51% joint venture Bharat Coal Gasification and
-         why: Financial commitments for equity infusions and cost overruns increase capital allocation risks for the project.
+         why: Leadership transition in financial oversight introduces executive execution risks and shapes financial reporting strategy.
+  [78] BAJFINANCE Fund raise    2026-11-17 +1  Allotted 11,41,46,341 equity shares at ₹1,025 each, aggregating ₹11,700 crore via qualified institutions place
+         why: Increases equity capital and dilutes existing shareholdings while expanding capital base for future lending growth.
+  [76] LT         M&A           2026-12-15  Completed disposal of entire stake in subsidiary L&T Metro Rail (Hyderabad) Limited to Hyderabad Metro Rail Li
+         why: Removes a loss-making or capital-intensive transport asset, altering long-term debt profile and freeing capital for core engineering operations.
+  [68] RELIANCE   Litigation    2026-12-11  RIL settled the KG-D6 gas migration dispute for ₹16,371 crore payable in two instalments, ending the 2016 liti
+         why: The cash outflow reduces liquidity, while resolving the long-standing litigation removes a major regulatory overhang.
+  [68] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for its 51% joint venture BCGCL's debt financing of ap
+         why: Financial commitments for project equity and cost overruns raise future capital allocation risks and contingent liabilities.
 
 GLANCE
-  [60] ITC        M&A           2026-12-14  Subsidiary ITC Infotech acquired 1,67,50,229 equity shares representing 11% of Happiest Minds Technologies fro
-         why: Increases capital allocation to technology investments through the subsidiary stake purchase.
   [55] COALINDIA  Management    2026-11-21 +1  Coal India promoted Debabrata Ghosh and Rajesh V Nair as Senior Management Personnel (Executive Directors).
+         why: Senior leadership changes in key operational and human resource roles may influence organizational execution and workforce strategy.
+  [44] ETERNAL    M&A           2026-12-04  Completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on December 3, 202
+         why: The restructuring of minority investments has no material impact on earnings or risk profile.
+  [40] HAL        Capex         2026-12-09  Ministry of Defence signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier ai
+         why: This order adds to future revenue visibility by securing a major avionics upgrade contract.
+  [40] ICICIBANK  Litigation    2026-11-27  West Bengal tax authorities issued a GST demand order of ₹36.8 crore on November 26, 2026, which the bank plan
+         why: Unfavorable resolution of this tax demand increases legal outflows, reducing earnings and cash reserves.
+  [39] LT         Press release 2026-12-02  L&T Wins (Major*) Order for Bengaluru Airport Expansion
          why: —
-  [44] ETERNAL    M&A           2026-12-04  Completed acquisition of shares in Vivish Technologies and sale of shares in Adonmo on December 3, 2026.
-         why: Alters the investment portfolio through the exchange of equity stakes in these entities.
-  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on 9th December 2026 for upgrading 32 ICG Dornier aircraft.
-         why: Secures revenue addition and reinforces manufacturing growth through a new domestic defence contract.
-  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: Setting a hearing date progresses ongoing litigation without altering liabilities.
-  [39] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to 15,000 crore from GRSE to construct two Next Generation Corvettes fo
-         why: This contract bolsters the order backlog in the precision engineering and systems business, supporting future revenue growth.
+  [39] LT         Press release 2026-12-01  On December 1, 2026, Larsen & Toubro secured mega orders from Garden Reach Shipbuilders & Engineers for constr
+         why: —
   [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: New energy storage order adds to the renewables infrastructure order book.
-  [38] RELIANCE   Press release 2026-12-11  On December 11, 2026, Reliance Industries agreed to pay the Government of India ₹16,371 crore to settle the KG
-         why: Settling a gas migration dispute resolves contingent liabilities with the government.
-  [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
-         why: Monthly sales figures provide direct visibility into vehicle volume demand.
-  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
-         why: Monthly sales updates indicate automotive volume trends.
+         why: —
+  [39] LT         Press release 2026-11-23  Larsen & Toubro Secures (Large*) Order for Deploying AI Cluster
+         why: —
+  [36] INFY       M&A           2026-11-18  Infosys subsidiary Infosys Singapore will invest JPY 1.59 billion to acquire a 10.1% stake in a joint venture 
+         why: —
+  [35] BHARTIARTL Press release 2026-12-16  Bharti Airtel credited 190,510 fully paid-up equity shares for trading from December 17, 2026, following the f
+         why: —
+  [35] MARUTI     Press release 2026-12-16  On 16 December 2026, Maruti Suzuki signed an MoU with BPCL to establish vehicle service touchpoints at BPCL fu
+         why: —
+  [35] TCS        Press release 2026-12-16  Press Release - TCS study finds 86% of manufacturers using AI in production see margin gains
+         why: —
+  [35] INFY       Press release 2026-12-15  Infosys was named a leader in infrastructure outsourcing services by Forrester, receiving top scores in resili
+         why: —
+  [35] ITC        Press release 2026-12-14  On 14th December 2026, ITC Infotech acquired 1,67,50,229 equity shares, representing 11% of Happiest Minds Tec
+         why: —
+  [35] COALINDIA  Press release 2026-12-14  Efforts to restore Ventilation in progess at Chinakuri No.3 mine, rescue operations continue
+         why: —
+  [35] TCS        Press release 2026-12-14  Press Release - TCS launches 10th Gemini Experience Center globally and first in UK&I and Europe to help accel
+         why: —
+  [35] SUNPHARMA  Press release 2026-12-11  On 11 December 2026, subsidiary Sun Pharma America merged into Organon & Co. and ceased to be a subsidiary.
+         why: —
+  [35] RELIANCE   Press release 2026-12-11  Reliance Industries and Government of India agreed on a settlement amount of ₹16,371 crore for KG D6 gas migra
+         why: —
+  [35] TCS        Press release 2026-12-10  On December 10, 2026, Tata Consultancy Services signed a multi-year global IT transformation agreement with Ag
+         why: —
+  [35] COALINDIA  Press release 2026-12-09  On 09.12.2026, Coal India received a letter of award from Rajasthan Solar Park Development Company Limited for
+         why: —
+  [35] TCS        Press release 2026-12-09  Tata Consultancy Services announced on December 9, 2026, that it will modernise the Bureau of Indian Standards
+         why: —
+  [35] INFY       Press release 2026-12-08  Infosys entered a strategic collaboration with TITAN Group to drive AI-led digital transformation across globa
+         why: —
+  [35] TCS        Press release 2026-12-08  On December 8, 2026, Tata Consultancy Services became the first systems integrator to bring Mistral's Crash Dy
+         why: —
   [35] LT         Press release 2026-12-08  L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business
-         why: New building and factory orders add to the infrastructure order book.
-  [35] LT         Press release 2026-11-23  Subsidiary LTN Compute secured a large order worth between ₹2,500 crore and ₹5,000 crore to deploy NVIDIA B300
-         why: Expands revenue streams into advanced AI infrastructure services, diversifying earnings growth potential.
+         why: —
+  [35] BHARTIARTL Press release 2026-12-07  Bharti Airtel received ₹8.17 crore on December 7, 2026, converting 191,481 partly paid-up equity shares into f
+         why: —
+  [35] TCS        Press release 2026-12-04  Press Release - TCS-SAP Future-Ready Skies Study: 51% of aerospace and defense companies see manufacturing as 
+         why: —
+  [35] ETERNAL    Press release 2026-12-02  Company launched Ether, an enterprise AI platform that allows non-engineers to build internal workflows and ap
+         why: —
+  [35] M&M        Press release 2026-12-01  Company received an overall independent ESG rating of 78.1 from SES ESG Research, up from 77.9 previously.
+         why: —
+  [35] COALINDIA  Press release 2026-12-01  Coal India announced a 12 percent growth in coal supplies to the power sector at 55.8 million tonnes in Novemb
+         why: —
+  [35] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: —
+  [35] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: —
+  [35] INFY       Press release 2026-11-25  Infosys became the world's first organization to achieve CMMI AI Maturity Level 5, validating its responsible 
+         why: —
   [35] MARUTI     Press release 2026-11-22  Maruti Suzuki increased prices on select models by a volume weighted average of 0.31% effective November 22, 2
-         why: Product price hikes impact vehicle margins and consumer demand.
+         why: —
   [35] DIXON      Press release 2026-11-21  On 21st November 2026 Dixon Technologies consummated the acquisition of movable assets from Vimal Plast for ₹4
-         why: Asset purchase expands manufacturing footprint and operational capacity.
+         why: —
+  [35] RELIANCE   Press release 2026-11-19  This is further to the disclosure dated November 13, 2026 made by the Company. We wish to inform you that the 
+         why: —
+  [35] COALINDIA  Press release 2026-11-19  On November 19, 2026, the Ministry of Heavy Industries issued a Letter of Intent to Coal India for setting up 
+         why: —
+  [35] RELIANCE   Press release 2026-11-17  This is further to the disclosure dated November 12, 2026 made by the Company. We wish to inform you that the 
+         why: —
+  [35] INFY       Press release 2026-11-17  Infosys has been named a Leader in the Gartner Magic Quadrant for Public Cloud Optimization and Transformation
+         why: —
+  [35] TCS        Press release 2026-11-17  Press Release - HFS Research ranks TCS as a leader in agentic application management services
+         why: —
+  [35] RELIANCE   Press release 2026-11-16  This is further to the disclosure dated November 6, 2026 made by the Company. We wish to inform you that the C
+         why: —
 
-digest: 189 items {"act":6,"glance":14,"routine":169} · 20 quotes · 23 LLM calls (49 cached) · 40663 tokens · 88s
+digest: 198 items {"act":7,"glance":40,"routine":151} · 20 quotes · 32 LLM calls (62 cached) · 42701 tokens · 549s
+errors (1):
+  triage: Error: Gemini: retries exhausted (last status 503)
