@@ -14,7 +14,6 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -33,18 +32,19 @@ results cross-check against screener:
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
 enrich: 10 management changes
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
 Warning: TT: undefined function: 21
-bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -56,8 +56,8 @@ bio lookup failed (smart) Shri Rajesh V Nair Error: Gemini: retries exhausted (l
 assess: 20 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -67,8 +67,8 @@ enrich: 3 one-liners
 Warning: TT: undefined function: 32
 
 ACT
-  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. for USD 14.00 per share in cash, making it a wholly owne
-         why: Expands global reach into women's health and biosimilars, altering top-line growth and earnings profile.
+  [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. for USD 14.00 per share in cash on December 11, 2026.
+         why: Expands global reach into women's health, dermatology, and biosimilars, reshaping future revenue growth and integration risks.
   [80] COALINDIA  M&A           2026-11-27 +1  Mahanadi Coalfields Limited completed its IPO at ₹136.00 per share, reducing the company's stake from 100% to 
          why: Unlocks substantial cash proceeds from the subsidiary share sale while retaining majority control and consolidated reporting.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
@@ -103,7 +103,7 @@ GLANCE
          why: Securing these major defense shipbuilding orders adds to the order book, supporting future revenue growth in high-tech manufacturing.
   [39] LT         Press release 2026-11-23  Larsen & Toubro secured a large order worth ₹2,500 to ₹5,000 crore for deploying an AI cluster at its Chennai 
          why: Expands revenue streams in digital infrastructure and technology services.
-  [38] BHARTIARTL Fund raise    2026-12-16  Bharti Airtel credited 190,510 fully paid-up equity shares for trading from December 17, 2026, following the f
+  [38] BHARTIARTL Fund raise    2026-12-16  Update on conversion of partly paid-up equity shares into fully paid-up equity shares, upon receipt of First a
          why: Partly paid-up shares converted upon call money receipt.
   [38] BHARTIARTL Fund raise    2026-12-07  Bharti Airtel received ₹8.17 crore on December 7, 2026, converting 191,481 partly paid-up equity shares into f
          why: Partly paid-up shares converted upon final call receipt.
@@ -116,4 +116,4 @@ GLANCE
   [35] COALINDIA  Press release 2026-12-09  On 09.12.2026, Coal India received a letter of award from Rajasthan Solar Park Development Company Limited for
          why: Letter of award received for solar park project.
 
-digest: 183 items {"act":6,"glance":17,"routine":160} · 20 quotes · 22 LLM calls (51 cached) · 36923 tokens · 100s
+digest: 183 items {"act":6,"glance":17,"routine":160} · 20 quotes · 2 LLM calls (70 cached) · 3638 tokens · 42s
