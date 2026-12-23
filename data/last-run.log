@@ -1,12 +1,8 @@
 prices: 20 stocks
 filings: 2026-11-23 → 2026-12-23
-filings: 207 raw
+filings: 213 raw
 opaque: 34 filings with uninformative titles
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -29,6 +25,7 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 triage: 79 headlines
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 enrich: 2 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
@@ -40,23 +37,22 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
-Warning: TT: undefined function: 21
-bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Deepak Saxena Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Deepak Saxena Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (lite) Shri Binay Kumar Jha Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Shri Binay Kumar Jha Error: Gemini: retries exhausted (last status 429)
-assess: 22 filings read before ranking
-Warning: TT: undefined function: 21
+assess: 17 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
@@ -65,10 +61,8 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+enrich: 6 one-liners
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-enrich: 4 one-liners
-Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
 
 ACT
@@ -80,10 +74,6 @@ ACT
          why: Leadership continuity for financial reporting and strategic oversight transitions to a new chief financial officer.
   [76] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for JV Bharat Coal Gasification and Chemicals Limited 
          why: Financial commitments toward project cost overruns and debt servicing increase potential capital allocation risks.
-  [72] RELIANCE   Litigation    2026-12-11  Reliance Industries settled the KG-D6 gas migration dispute with the government for ₹16,371 crore payable in t
-         why: Resolving this longstanding litigation requires a ₹16,371 crore cash outflow while removing legal overhang and adverse judicial findings.
-  [72] RELIANCE   Litigation    2026-12-11  Reliance Industries agreed to pay ₹16,371 crore in two instalments to settle the Government of India gas migra
-         why: Cash outflows of ₹16,371 crore will reduce liquidity, while resolving a long-standing legal dispute.
 
 GLANCE
   [64] LT         M&A           2026-12-15  Larsen & Toubro completed the disposal of its entire shareholding in subsidiary L&T Metro Rail (Hyderabad) Lim
@@ -92,29 +82,31 @@ GLANCE
          why: Senior leadership addition strengthens wholesale credit risk management and underwriting frameworks for the commercial portfolio.
   [55] COALINDIA  Management    2026-11-23  Appointment of Excecutive Director ( Co-ordination) and Executive Director (Contracts) in CIL w.e.f. 23.11.26
          why: —
-  [44] ETERNAL    M&A           2026-12-04  Eternal completed the sale of its shares in Adonmo to Vivish Technologies (Mygate) and acquisition of shares i
-         why: —
-  [40] HAL        Capex         2026-12-09  Ministry of Defence signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier ai
-         why: The new contract adds revenue from aircraft upgrades, boosting order book growth.
+  [48] ETERNAL    M&A           2026-12-04  Eternal completed the sale of its shares in Adonmo Private Limited to Vivish Technologies Private Limited and 
+         why: This cross-portfolio transaction reshapes minority technology investments without materially altering overall earnings or financial growth.
+  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier aircraft.
+         why: Secures revenue and supports order book growth through defense avionics upgrades.
+  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: Appellate tribunal sets a new hearing date for a competition commission litigation.
   [39] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to ₹15,000 crore from GRSE to construct two Next Generation Corvettes f
          why: Secures long-term order book growth within the defense manufacturing segment.
   [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: Winning a battery energy storage order incrementally adds to the engineering backlog.
-  [36] ICICIBANK  Litigation    2026-12-23  ICICI Bank received a GST demand order of Rs 17.16 crore including tax, interest, and penalty, and plans to co
-         why: Tax demand creates a contingent liability affecting short-term cash flows and earnings risk.
-  [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: Appellate hearing date scheduling maintains status quo on ongoing regulatory dispute.
-  [35] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
-         why: New international project partnership diversifies upstream oil and gas asset exposure.
-  [35] COALINDIA  Press release 2026-12-09  On 09.12.2026, Coal India received a letter of award from Rajasthan Solar Park Development Company Limited for
-         why: New contract win expands revenue streams in the renewable energy sector.
+         why: New energy storage order reinforces segment revenue visibility.
+  [38] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
+         why: Partners with energy companies to sign an agreement for a major center project.
+  [38] BHARTIARTL Fund raise    2026-12-16  Bharti Airtel credited 190,510 fully paid-up equity shares for trading from December 17, 2026, following the f
+         why: —
+  [38] BHARTIARTL Fund raise    2026-12-07  Bharti Airtel received ₹8.17 crore on December 7, 2026, converting 191,481 partly paid-up equity shares into f
+         why: —
+  [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: Releases monthly vehicle sales volume numbers.
+  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: Publishes monthly business and automotive sales volume updates.
+  [35] RELIANCE   Press release 2026-12-11  On December 11, 2026, Reliance Industries agreed to pay the Government of India ₹16,371 crore to settle the KG
+         why: Settles a long-standing gas migration dispute restoring principal and interest to the government.
   [35] LT         Press release 2026-12-02  Larsen & Toubro secured a major EPC order between ₹5,000 crore and ₹10,000 crore from BIAL on December 2, 2026
          why: The contract bolsters the order backlog in the infrastructure segment, supporting future revenue growth.
-  [35] COALINDIA  Press release 2026-12-01  Coal India announced a 12 percent growth in coal supplies to the power sector at 55.8 million tonnes in Novemb
-         why: Growth in fuel supply volume improves operational revenue generation in the core segment.
-  [35] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 1,05,624 units in November 2026, marking a 14% growth year
-         why: Higher vehicle volumes drive revenue growth despite production constraints from festive holidays and planned maintenance.
   [35] LT         Press release 2026-11-23  L&T's subsidiary LTN Compute secured a large order between ₹2,500 crore and ₹5,000 crore to deploy additional 
          why: Expands revenue streams into high-growth digital infrastructure and advanced computing services.
 
-digest: 195 items {"act":6,"glance":15,"routine":174} · 20 quotes · 26 LLM calls (52 cached) · 43523 tokens · 87s
+digest: 201 items {"act":4,"glance":16,"routine":181} · 20 quotes · 5 LLM calls (69 cached) · 13356 tokens · 66s
