@@ -1,6 +1,6 @@
 prices: 20 stocks
 filings: 2026-11-24 → 2026-12-24
-filings: 209 raw
+filings: 213 raw
 opaque: 34 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -20,7 +20,6 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -28,29 +27,30 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 triage: 75 headlines
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 enrich: 2 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
   SUNPHARMA  no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf
 enrich: 10 management changes
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
-assess: 21 filings read before ranking
+assess: 15 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: invalid function id: 136
@@ -59,15 +59,13 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+enrich: 5 one-liners
 Warning: TT: undefined function: 21
-enrich: 2 one-liners
 Warning: TT: undefined function: 21
 
 ACT
   [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the all-cash acquisition of Organon & Co. for USD 14.00 per share, making it a wholly own
          why: Expands global scale, women health and dermatology portfolios, altering future revenue growth and risk profile.
-  [80] RELIANCE   Litigation    2026-12-11  RIL settled the KG D6 gas migration claim with the Government of India for ₹16,371 crore payable in two instal
-         why: This cash outflow reduces earnings and liquidity, removing a long-standing legal liability without admitting any wrongdoing.
   [80] COALINDIA  M&A           2026-11-27 +1  Subsidiary Mahanadi Coalfields completed its IPO at ₹136 per share, listing on BSE and NSE on November 27, 202
          why: Unlocks subsidiary value and generates cash proceeds through the partial share sale, while retaining majority control.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
@@ -86,25 +84,27 @@ GLANCE
          why: Increases capital allocation to technology investments, altering consolidated group risk and cash deployment.
   [55] BAJFINANCE Management    2026-12-21  Appointment of Shri Rajeev Kumar as President - Credit Risk & Underwriting (Commercial Business) effective tod
          why: Senior leadership addition in credit risk strengthens underwriting oversight for the commercial lending business.
-  [48] ETERNAL    M&A           2026-12-04  Eternal completed the acquisition of shares in Vivish Technologies and the sale of shares in Adonmo on Decembe
-         why: Portfolio realignment alters asset holdings without materially impacting overall scale or earnings.
-  [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on 9th December 2026 for upgrading 32 ICG Dornier aircraft.
-         why: Secures revenue addition in the defence segment through new equipment integration work.
-  [36] ICICIBANK  Litigation    2026-12-23  ICICI Bank received a GST demand order of Rs 17.16 crore including tax, interest, and penalty, and plans to co
-         why: Company received a GST tax demand order of Rs 17.16 Crores.
+  [48] ETERNAL    M&A           2026-12-04  Eternal Limited completed the acquisition of shares in Vivish Technologies Private Limited and the sale of sha
+         why: This cross-shareholding adjustment shifts minority investments, but does not alter overall earnings or cash returns.
+  [40] HAL        Capex         2026-12-09  Ministry of Defence signed a ₹650 crore contract with HAL on December 09, 2026, to upgrade 32 ICG Dornier airc
+         why: This order adds revenue growth through defense equipment upgrades, supporting future earnings.
+  [38] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
+         why: Partnership agreement signed for international energy project execution.
+  [38] BHARTIARTL Fund raise    2026-12-16  Bharti Airtel credited 190,510 fully paid-up equity shares for trading from December 17, 2026, following the f
+         why: Conversion of partly paid shares increases fully paid capital base.
+  [38] LT         Press release 2026-12-08  L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business
+         why: Significant order wins bolster construction business revenue backlog.
+  [38] BHARTIARTL Fund raise    2026-12-07  Bharti Airtel received ₹8.17 crore on December 7, 2026, converting 191,481 partly paid-up equity shares into f
+         why: Conversion of partly paid shares completes capital call process.
   [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: NCLAT fixes a hearing date for the CCI litigation.
-  [36] ICICIBANK  Litigation    2026-11-27  ICICI Bank received an appellate order for a GST demand of INR 36.80 crore, including tax, interest, and penal
-         why: Tax demand order introduces potential contingent liabilities requiring monitoring.
-  [36] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: Significant battery energy storage system order adds incremental revenue.
-  [35] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
-         why: Enters a new partnership agreement for the Carabobo 1 Centre Norte Project.
+         why: Appellate tribunal schedules hearing date for ongoing regulatory litigation.
   [35] LT         Press release 2026-12-02  Larsen & Toubro secured a major engineering, procurement and construction order worth ₹5,000 to 10,000 crore f
          why: This contract adds to the order book, supporting future revenue growth without altering overall earnings significantly.
+  [35] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: Monthly sales volume report indicates underlying demand trends.
   [35] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
-         why: Monthly sales data provides near-term volume trends for automotive demand.
+         why: Monthly sales volume update provides demand visibility for automotive products.
   [35] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, for constructing two Next Generation Corvettes for the
          why: —
 
-digest: 197 items {"act":8,"glance":12,"routine":177} · 20 quotes · 26 LLM calls (47 cached) · 44384 tokens · 118s
+digest: 200 items {"act":7,"glance":13,"routine":180} · 20 quotes · 5 LLM calls (65 cached) · 12838 tokens · 47s
