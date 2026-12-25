@@ -22,7 +22,8 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-triage: 72 headlines
+Warning: TT: undefined function: 21
+triage: 73 headlines
 [gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 enrich: 2 results
 results cross-check against screener:
@@ -32,16 +33,16 @@ enrich: 9 management changes
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
-Warning: TT: undefined function: 21
 [gemini] smart tier 429 → using lite
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
 bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 assess: 19 filings read before ranking
@@ -53,7 +54,8 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-enrich: 3 one-liners
+Warning: TT: undefined function: 21
+enrich: 4 one-liners
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 
@@ -82,17 +84,23 @@ GLANCE
          why: This cross-shareholding adjustment shifts minority investments, but does not alter overall earnings or cash returns.
   [40] HAL        Capex         2026-12-09  Ministry of Defence signed a ₹650 crore contract with HAL on December 09, 2026, to upgrade 32 ICG Dornier airc
          why: This order adds revenue growth through defense equipment upgrades, supporting future earnings.
-  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: Appellate tribunal schedules hearing date for ongoing regulatory litigation.
-  [39] LT         Press release 2026-11-25  On November 25, 2026, Larsen & Toubro won a significant order to develop a battery energy storage system in Gu
-         why: Order win contributes to backlog growth in the energy sector.
   [38] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
-         why: New international project partnership expands overseas energy operations.
+         why: Partnership signed with ONGC Videsh and Repsol for the Carabobo 1 project.
+  [38] BHARTIARTL Fund raise    2026-12-07  Bharti Airtel received ₹8.17 crore on December 7, 2026, converting 191,481 partly paid-up equity shares into f
+         why: Conversion of partly paid-up equity shares into fully paid-up shares upon call receipt.
   [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
-         why: Monthly sales figures provide immediate visibility into automotive volume demand.
+         why: Monthly sales volume update provides direct insight into near term revenue demand.
+  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: Monthly sales volume figures indicate current demand trends and operational performance.
+  [36] ICICIBANK  Litigation    2026-12-23  ICICI Bank received a GST demand order of Rs 17.16 crore including tax, interest, and penalty, and plans to co
+         why: GST tax demand order of Rs 17.16 Crores received.
+  [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: NCLAT fixes hearing date for CCI litigation.
+  [36] RELIANCE   Litigation    2026-12-11  Update to disclosure dated March 4, 2025 on the KG D6- Gas migration Claims against Reliance Industries Limite
+         why: —
   [35] LT         Press release 2026-12-02  Larsen & Toubro secured a major engineering, procurement and construction order worth ₹5,000 to 10,000 crore f
          why: This contract adds to the order book, supporting future revenue growth without altering overall earnings significantly.
   [35] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, for constructing two Next Generation Corvettes for the
          why: —
 
-digest: 197 items {"act":7,"glance":10,"routine":180} · 20 quotes · 3 LLM calls (65 cached) · 9983 tokens · 42s
+digest: 197 items {"act":7,"glance":13,"routine":177} · 20 quotes · 3 LLM calls (66 cached) · 10068 tokens · 38s
