@@ -5,7 +5,6 @@ opaque: 30 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -29,18 +28,19 @@ results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
 enrich: 8 management changes
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
+[gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
 Warning: TT: undefined function: 21
-bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+bio lookup failed (lite) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 bio lookup failed (smart) Mr. Puneet Sharma Error: Gemini: retries exhausted (last status 429)
 assess: 15 filings read before ranking
 Warning: TT: undefined function: 21
@@ -58,7 +58,7 @@ ACT
   [88] SUNPHARMA  M&A           2026-12-11  On December 11, 2026, Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary.
          why: Expands global reach into women's health and biosimilars, altering revenue growth and risk profiles.
   [78] HDFCBANK   Management    2026-11-30  Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank
-         why: Leadership transition in financial oversight alters execution risk and strategic financial governance.
+         why: The transition in financial leadership alters oversight and reporting continuity.
   [76] LT         M&A           2026-12-15  Completed the disposal of its entire shareholding in subsidiary L&T Metro Rail (Hyderabad) Limited to Hyderaba
          why: Eliminates a capital-intensive subsidiary, reshaping long-term cash flows and reducing overall business risk.
   [72] RELIANCE   Litigation    2026-12-11  Reliance Industries settled the KG-D6 gas migration dispute with the government for ₹16,371 crore, payable in 
@@ -96,4 +96,4 @@ GLANCE
   [35] LT         Press release 2026-12-01  L&T secured a mega order from GRSE on December 1, 2026, for constructing two Next Generation Corvettes for the
          why: —
 
-digest: 182 items {"act":4,"glance":15,"routine":163} · 20 quotes · 16 LLM calls (47 cached) · 26971 tokens · 117s
+digest: 182 items {"act":4,"glance":15,"routine":163} · 20 quotes · 1 LLM calls (62 cached) · 699 tokens · 32s
