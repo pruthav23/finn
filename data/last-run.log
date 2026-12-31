@@ -1,8 +1,7 @@
 prices: 20 stocks
 filings: 2026-12-01 → 2026-12-31
-filings: 206 raw
-opaque: 37 filings with uninformative titles
-Warning: TT: undefined function: 21
+filings: 210 raw
+opaque: 38 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -29,26 +28,26 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 triage: 78 headlines
 enrich: 1 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
-enrich: 8 management changes
-Warning: TT: undefined function: 21
+enrich: 9 management changes
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
 bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-assess: 21 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+assess: 17 filings read before ranking
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -57,49 +56,59 @@ Warning: TT: invalid function id: 136
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
+Warning: TT: undefined function: 32
 Warning: TT: undefined function: 21
-Warning: TT: undefined function: 21
-enrich: 3 one-liners
+enrich: 5 one-liners
 Warning: TT: undefined function: 21
 
 ACT
   [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the acquisition of Organon & Co. as a wholly owned subsidiary on December 11, 2026.
          why: Expands global scale into women's health and biosimilars, reshaping future revenue streams and increasing capital allocation risks.
-  [76] COALINDIA  M&A           2026-12-05  Coal India board approved a sponsor support undertaking for its 51% joint venture BCGCL's debt financing of ap
-         why: Potential cash outflows and equity infusion obligations for cost overruns or cash mismatches increase contingent liability risks.
-  [72] RELIANCE   Litigation    2026-12-11  RIL settled the KG-D6 gas migration dispute, agreeing to pay ₹16,371 crore in two instalments to the Governmen
-         why: The cash outflow reduces liquidity, while resolving a long-standing legal risk and expunging all adverse judicial findings.
+  [76] COALINDIA  M&A           2026-12-05 +1  Coal India board approved a sponsor support undertaking for its 51 percent joint venture Bharat Coal Gasificat
+         why: Financial commitments toward project cost overruns and cash flow mismatches increase contingent liabilities.
 
 GLANCE
+  [64] HDFCBANK   Management    2026-12-31 +1  Superannuation of Mr. Kaizad Bharucha as the Deputy Managing Director of HDFC Bank Limited
+         why: Leadership transition at the top management level introduces execution risks for the bank's core strategic operations.
   [64] LT         M&A           2026-12-15  On December 15, 2026, the company completed the sale of its entire shareholding in subsidiary L&T Metro Rail (
          why: Divesting this loss-making asset removes ongoing capital drains and alters future cash flows.
   [60] DIXON      M&A           2026-12-29  Dixon Technologies mutually terminated the proposed joint venture with HKC Overseas Limited as conditions prec
          why: The subsidiary will now independently undertake the planned manufacturing operations with no financial impact from the canceled partnership.
-  [56] ICICIBANK  Litigation    2026-12-30  GST authority upheld a demand of ₹229.14 crore with a penalty of ₹22.91 crore against the bank.
-         why: The penalty and potential tax outgo create minor downside risks to earnings if the appeal fails.
   [55] COALINDIA  Management    2026-12-29  Shri Anand relinquished charge as Executive Director (Production) following his appointment as Director (Techn
          why: —
   [55] BAJFINANCE Management    2026-12-21  Appointment of Shri Rajeev Kumar as President - Credit Risk & Underwriting (Commercial Business) effective tod
          why: Senior leadership addition strengthens underwriting frameworks and risk management capabilities across commercial wholesale credit portfolios.
   [52] ETERNAL    M&A           2026-12-04  Eternal completed the sale of Adonmo shares and acquisition of Vivish Technologies shares on December 3, 2026.
          why: —
+  [44] RELIANCE   M&A           2026-12-17  Reliance signed an agreement with PDVSA, ONGC Videsh, and Repsol for the Carabobo 1 Centro Norte project in Ve
+         why: This exploration venture expands upstream oil operations but remains too small to alter overall earnings or growth.
   [44] ITC        M&A           2026-12-14  Subsidiary ITC Infotech acquired 1,67,50,229 equity shares representing 11% of Happiest Minds Technologies on 
          why: Increases capital deployment into a technology subsidiary's strategic investment, altering group asset allocation without impacting core earnings.
   [42] M&M        Fund raise    2026-12-11  Mahindra & Mahindra invested ₹950.87 crore in SML Mahindra's rights issue on 10th December 2026, raising its s
          why: Capital allocation to a subsidiary increases financial exposure while raising the majority stake marginally.
   [40] HAL        Capex         2026-12-09  MoD signed a ₹650 crore contract with HAL on December 9, 2026, for upgrading 32 ICG Dornier aircraft.
          why: Secures revenue and supports manufacturing workload through a defense upgrade order.
-  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
-         why: Fixes a litigation hearing date before the appellate tribunal.
-  [38] RELIANCE   Press release 2026-12-17  On December 16, 2026, Reliance, ONGC Videsh, and Repsol signed an agreement with PDVSA for the Carabobo 1 Cent
-         why: Enters into a new international project partnership agreement with PDVSA.
-  [36] RELIANCE   Litigation    2026-12-11  Reliance Industries and Government of India agreed on a settlement amount of ₹16,371 crore for KG D6 gas migra
+  [39] COALINDIA  Press release 2026-12-09  Received a letter of award for setting up a 975 MW Solar PV Power Project with 2540 MWh BESS at Pugal Solar Pa
+         why: Diversifies energy output into renewable generation and storage over a 24-month execution timeline.
+  [39] LT         Press release 2026-12-02  L&T Wins (Major*) Order for Bengaluru Airport Expansion
+         why: Major infrastructure order increases order backlog and revenue visibility.
+  [38] MARUTI     Press release 2026-12-01  In November 2026, Maruti Suzuki sold a total of 235,478 units comprising domestic sales of 192,021 units and 3
+         why: Monthly sales figures signal demand trends and revenue momentum.
+  [38] M&M        Press release 2026-12-01  Mahindra & Mahindra reported total vehicle sales of 105,624 units in November 2026, registering a 14% growth y
+         why: Monthly sales numbers indicate consumer demand strength and near-term revenue direction.
+  [36] ICICIBANK  Litigation    2026-12-30  Tax authority upheld a GST demand of Rs 2.29 billion plus a Rs 229 million penalty; the bank will contest it v
+         why: Creates financial outflow and impacts earnings through a tax liability.
+  [36] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: Sets a legal hearing date for an ongoing regulatory dispute.
+  [36] BHARTIARTL Litigation    2026-12-03  Bharti Airtel received a penalty notice of Rs. 1,01,000 from the Department of Telecommunications for alleged 
+         why: Regulatory penalty creates a minor direct cash outflow and compliance risk.
+  [35] RELIANCE   Press release 2026-12-11  On December 11, 2026, Reliance Industries agreed to pay the Government of India ₹16,371 crore to settle the KG
+         why: Settles a gas migration dispute with the government, recovering funds.
+  [35] RELIANCE   Press release 2026-12-11  Reliance Industries and Government of India agreed on a settlement amount of ₹16,371 crore for KG D6 gas migra
          why: —
-  [35] LT         Press release 2026-12-02  L&T won a major EPC order between ₹5,000 crore and ₹10,000 crore from BIAL for Phase-II of Terminal 2 expansio
-         why: The contract adds to order inflows supporting future infrastructure revenue growth.
-  [35] COALINDIA  Press release 2026-12-01  Coal India announced a 12 percent growth in coal supplies to the power sector at 55.8 million tonnes in Novemb
-         why: Higher supplies to the power sector boost revenues.
+  [35] LT         Press release 2026-12-08  L&T Wins Orders (Significant*) for Residential, Commercial Buildings & Factories Business
+         why: New orders boost order book and future revenue visibility for the business.
   [35] LT         Press release 2026-12-01  L&T secured a mega order worth ₹10,000 to ₹15,000 crore from GRSE to construct two Next Generation Corvettes f
          why: This contract win supports long-term revenue growth within the precision engineering segment.
 
-digest: 196 items {"act":3,"glance":15,"routine":178} · 20 quotes · 27 LLM calls (44 cached) · 45948 tokens · 103s
+digest: 196 items {"act":2,"glance":21,"routine":173} · 20 quotes · 8 LLM calls (67 cached) · 16082 tokens · 44s
