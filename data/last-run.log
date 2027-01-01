@@ -1,7 +1,7 @@
 prices: 20 stocks
 filings: 2026-12-02 → 2027-01-01
-filings: 158 raw
-opaque: 31 filings with uninformative titles
+filings: 205 raw
+opaque: 34 filings with uninformative titles
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -24,12 +24,17 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-triage: 62 headlines
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
+triage: 76 headlines
 [gemini] gemini-2.5-flash-lite unavailable → gemini-3.5-flash-lite
 enrich: 1 results
 results cross-check against screener:
   BAJFINANCE no quarterly table found in https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf
-enrich: 8 management changes
+enrich: 9 management changes
+Warning: TT: undefined function: 21
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -38,7 +43,8 @@ bio lookup failed (lite) Shri Rajeev Kumar Error: Gemini: retries exhausted (las
 [gemini] gemini-2.5-flash unavailable → gemini-3.8-flash
 [gemini] smart tier 429 → using lite
 bio lookup failed (smart) Shri Rajeev Kumar Error: Gemini: retries exhausted (last status 429)
-assess: 14 filings read before ranking
+assess: 19 filings read before ranking
+Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
@@ -49,19 +55,28 @@ Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
 Warning: TT: undefined function: 21
-enrich: 0 one-liners
+enrich: 1 one-liners
+Warning: TT: undefined function: 32
 
 ACT
   [88] SUNPHARMA  M&A           2026-12-11  Sun Pharma completed the all-cash acquisition of Organon & Co. on December 11, 2026, making it a wholly owned 
          why: The transaction expands global scale, product portfolios and geographic reach, altering long-term earnings growth and capital allocation.
+  [76] ITC        M&A           2026-12-14  Subsidiary ITC Infotech acquired an 11 percent stake in Happiest Minds Technologies, comprising 1,67,50,229 eq
+         why: Increases subsidiary capital allocation into technology services, altering group investment exposure and future consolidated earnings.
+  [76] RELIANCE   Litigation    2026-12-11  Reliance Industries settled the KG-D6 gas migration dispute with the government for ₹16,371 crore payable in t
+         why: Resolves a long-standing legal liability through a substantial cash outflow while expunging all adverse judicial findings.
   [76] COALINDIA  M&A           2026-12-05 +1  Coal India board approved sponsor support undertaking for a debt financing arrangement of ₹19,000 crore for JV
          why: Financial commitments and cost overrun obligations increase capital allocation risks for the joint venture project.
+  [72] RELIANCE   Litigation    2026-12-11  Reliance Industries agreed to pay a ₹16,371 crore settlement to the Government of India for the KG D6 gas migr
+         why: This cash outflow reduces earnings and cash reserves while resolving a long-standing legal risk.
 
 GLANCE
   [64] HDFCBANK   Management    2026-12-31 +1  Superannuation of Mr. Kaizad Bharucha as the Deputy Managing Director of HDFC Bank Limited
          why: The departure of a key executive introduces leadership transition risks for the institution's ongoing management.
   [60] DIXON      M&A           2026-12-29  On December 29, 2026, Dixon Technologies announced the mutual cessation of its proposed joint venture with HKC
          why: The planned manufacturing operations will proceed independently through a wholly owned subsidiary without any financial impact.
+  [60] RELIANCE   M&A           2026-12-17  Reliance signed a contract with PDVSA, ONGC Videsh, and Repsol on December 16, 2026, for the Carabobo 1 Centro
+         why: This venture adds long-term exploration risk and future capital commitments in overseas oil production assets.
   [60] LT         M&A           2026-12-15  Completed the disposal of its entire shareholding in subsidiary L&T Metro Rail (Hyderabad) Limited to Hyderaba
          why: Eliminates a capital-intensive subsidiary, altering future cash flows and capital allocation.
   [55] COALINDIA  Management    2026-12-29  Shri Anand relinquished charge as Executive Director (Production) following his appointment as Director (Techn
@@ -74,15 +89,15 @@ GLANCE
          why: Capital deployment increases exposure to the subsidiary, impacting cash reserves without altering consolidated earnings significantly.
   [40] HAL        Capex         2026-12-09  On December 9, 2026, the Ministry of Defence signed a ₹650 crore contract with HAL for upgrading 32 ICG Dornie
          why: Secures an order adding to the backlog and supporting medium-term revenue visibility.
+  [39] MARUTI     Litigation    2026-12-11  The Hon'ble National Company Law Appellate Tribunal scheduled the CCI matter hearing for 12th February 2027.
+         why: Sets a new hearing date for regulatory litigation.
+  [38] BHARTIARTL Fund raise    2026-12-16  Bharti Airtel credited 190,510 fully paid-up shares following a call, while 971 shares await conversion due to
+         why: —
   [36] ICICIBANK  Litigation    2026-12-30  Tax authority upheld a GST demand of Rs 2.29 billion plus a Rs 229 million penalty; the bank will contest it v
-         why: Upheld tax demand order creates a definite cash outflow risk.
+         why: GST demand order of specified amount is upheld.
+  [35] COALINDIA  Press release 2026-12-09  On 09.12.2026, Coal India received a letter of award from Rajasthan Solar Park Development Company Limited for
+         why: —
   [35] LT         Press release 2026-12-02  L&T secured a major EPC order between ₹5,000 crore and ₹10,000 crore from BIAL on December 2, 2026, for Bengal
          why: This contract addition expands the order book, supporting future revenue growth and medium-term earnings visibility.
 
-digest: 146 items {"act":2,"glance":10,"routine":134} · 20 quotes · 19 LLM calls (40 cached) · 31699 tokens · 196s
-errors (5):
-  filings RELIANCE: TypeError: fetch failed
-  filings DMART: Error: BSE 400 for 540376
-  filings ITC: TypeError: fetch failed
-  filings TITAN: Error: BSE 400 for 500114
-  filings MARUTI: Error: BSE 400 for 532500
+digest: 192 items {"act":5,"glance":14,"routine":173} · 20 quotes · 9 LLM calls (60 cached) · 19717 tokens · 42s
